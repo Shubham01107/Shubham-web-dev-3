@@ -1,0 +1,159 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+    background: #f8f9fa;
+}
+
+/* Reusable container */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 2rem 0;
+}
+
+/* HEADER & NAVBAR */
+.header {
+    background: white;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 1rem;
+    color: #333;
+    transition: color 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-links a:hover {
+    color: #0077ff;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 5rem 0;
+    animation: fadeIn 2s ease-in-out;
+}
+
+.hero-title {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.highlight {
+    color: #0077ff;
+}
+
+.hero-text {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Button with Hover Transition */
+.btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background: #0077ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.btn:hover {
+    background: #005fcc;
+    transform: scale(1.05);
+}
+
+/* ABOUT SECTION */
+.about {
+    text-align: center;
+}
+
+/* PROJECTS (CSS GRID) */
+.projects {
+    text-align: center;
+}
+
+.grid {
+    margin-top: 2rem;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+.card {
+    padding: 2rem;
+    background: white;
+    border-radius: 0.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+/* Hover animation on cards */
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* CONTACT SECTION */
+.contact {
+    text-align: center;
+    padding-bottom: 4rem;
+}
+
+/* KEYFRAME ANIMATION */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* MEDIA QUERIES */
+
+/* Tablets */
+@media (min-width: 600px) {
+    .hero-title {
+        font-size: 3rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+    .nav-links a {
+        font-size: 1.1rem;
+    }
+
+    .grid {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
